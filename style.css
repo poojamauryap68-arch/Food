@@ -1,0 +1,210 @@
+:root{
+    --navbar-height:59px;
+}
+
+#navbar{
+    display: flex;
+    align-items: center;
+}
+
+#logo{
+    margin: 20px 25px;
+}
+
+#logo img{
+    border-radius: 60px;
+    height: 80px;
+    width: 80px;
+    margin: 20px 25px;
+}
+
+
+#navbar ul{
+     display: flex;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#navbar::before{
+    content: "";
+    background-color: black;
+    position: absolute;
+    height: 12%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.8;
+    
+}
+
+#navbar ul li{
+    list-style: none;
+    font-size: 1.3rem;
+}
+
+#navbar ul li a{
+    color: white;
+    display: block;
+    padding: 3px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+
+}
+
+#navbar ul li a:hover{
+    color: black;
+    background-color: white;
+
+}
+#home{
+    display: flex;
+    flex-direction: column;
+    padding: 3px 80px;
+    
+    justify-content: center;
+    align-items: center;
+}
+
+#home::before{
+    content: "";
+    position: absolute;
+    background: url(img.f.jpg) no-repeat center center/cover;
+    margin-left: 15px;
+    margin-bottom: 126px;
+    height: 53%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.89;
+}
+
+#home{
+    color: white;
+    text-align: center;
+    
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#services{
+    margin: 34px;
+    display: flex;
+}
+#services .box{
+    border: 2px solid brown;
+    padding: 46px;
+    margin: 3px 6px;
+    border-radius: 28px;
+    background: #f2f2f2;
+    width: 360px;
+    height: 220px;
+}
+#services .box img{
+       height: 110px;
+       
+       margin: auto;
+       display: block;
+}
+
+#services .box{
+    overflow: hidden;
+}
+#services .box img{
+    transition: 0.5s;
+}
+#services .box img:hover{
+    transform: scale(1.1);
+    filter: brightness(80%);
+}
+
+#client-section::before{
+    content: "";
+    position: absolute;
+    background: url(img.v.png) no-repeat center center/cover;
+    width: 100%;
+    height: 38%;
+    z-index: -1;
+    opacity: 0.3;
+}
+
+#clients{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.client-item{
+    padding: 34px;
+}
+
+#clients img{
+    height: 111px;
+}
+
+#contact{
+    position: relative;
+}
+
+#contact::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.9;
+    background: url(img.c) no-repeat center center/cover;
+}
+
+#contact-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 34px;
+}
+#contact-box input,
+#contact-box textarea{
+    width: 100%;
+    padding: 0.5rem;
+}
+
+#contact-box form{
+    width: 35%;
+}
+#contact-box label{
+    font-size: 1.3rem;
+}
+
+footer{
+    background: black;
+    color: white;
+    padding: 9px 20px;
+}
+
+
+.h-primary{
+    font-size: 2.0rem;
+    padding: 12px;
+}
+.h-secondary{
+    font-size: 1.1rem;
+    padding: 12px;
+}
+
+
+#home p{
+    color: white;
+    text-align: center;
+    font-size: 10px;
+}
+.btn{
+    padding: 4px 10px;
+    border: 2px solid white;
+    background-color: brown;
+    color: white;
+    margin: 14px;
+    font-size: 1.3rem;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+.center{
+    text-align: center;
+}
+
